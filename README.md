@@ -23,6 +23,6 @@ It allows users to input their **date of birth** (day, month, year) and calculat
 
 ---
 
-## Live Demo
+## 🚀 Live Demo
 
 https://navneet-121.github.io/CodeAlpha_AgeCalculator/
