@@ -20,3 +20,9 @@ It allows users to input their **date of birth** (day, month, year) and calculat
 * **HTML** → Input form structure
 * **CSS** → Styling & layout
 * **JavaScript** → Age calculation logic and DOM manipulation
+
+---
+
+## Live Demo
+
+https://navneet-121.github.io/CodeAlpha_AgeCalculator/
